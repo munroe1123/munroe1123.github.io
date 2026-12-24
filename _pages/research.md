@@ -105,3 +105,8 @@ Carlo M. Horz and Munroe Kim
 **Evading Accountability through Government Advertising** (with Jonghoon Lee)
 
 **Favoring Our Own? The Journalist–Politician Revolving Door and Home-Outlet Favoritism**
+
+
+<script>
+  document.title = "Research | Munroe Kim";
+</script>
