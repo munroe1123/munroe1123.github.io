@@ -39,3 +39,9 @@ Professor Tara Slough
 **Spring 2025 — Recitation Instructor**  
 Professor Mike Gilligan
 [Teaching Evaluations (PDF)](https://www.dropbox.com/scl/fi/i9pu8xk30bpti8d5svjkk/ta_evaluation_spring_2025.pdf?rlkey=ypjr1l04f3zfy5paaidt4kcmb&st=ocri3h0y&dl=0)
+
+
+
+<script>
+  document.title = "Teaching | Munroe Kim";
+</script>
